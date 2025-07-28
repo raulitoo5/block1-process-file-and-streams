@@ -70,10 +70,10 @@ public class Main {
         // This code is commented because I don’t have Java installed on my computer yet,
         // so I still can’t execute the program from the terminal.
 
-//        if (args.length == 0) {
-//            System.err.println("Debes pasar la ruta del fichero como argumento.");
-//            System.exit(1);
-//        }
+        // if (args.length == 0) {
+        // System.err.println("Debes pasar la ruta del fichero como argumento.");
+        // System.exit(1);
+        // }
 
         AtomicInteger lineCounter = new AtomicInteger(0);
         AtomicInteger incorrectLines = new AtomicInteger(0);
@@ -96,15 +96,13 @@ public class Main {
                     }
                 });
 
-
         // Other form would be creating a method in which we check if the person object
         // is correct
         Stream<String> lines2 = HandleFile.openFile("Personas.csv");
 
-
         long contador = persons.size();
         // Other form is with functional programming
-//         long contador = persons.stream().count();
+        // long contador = persons.stream().count();
         System.out.println("We have " + contador + " persons");
 
         // Exercise 2.2.1. Filtrar personas menores de 25 años
