@@ -12,7 +12,6 @@ public class HandleFile {
 
     public static Stream<String> openFile(String pathName){
         // Here I am oppening the file
-        System.out.println("Directorio actual: " + System.getProperty("user.dir"));
 
         Stream<String> lines = null;
         Path path = Paths.get(pathName);
@@ -23,5 +22,4 @@ public class HandleFile {
         }
         return lines;
     }
-
 }

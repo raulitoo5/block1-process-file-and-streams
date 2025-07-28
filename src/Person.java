@@ -8,24 +8,11 @@ public class Person {
     public Person() {
     }
 
-    // I need to add "throws Exception" to this method because the validate method uses exceptions.
-    public Person(String name, String town, Integer age) throws Exception {
+    public Person(String name, String town, Integer age){
+
         this.name = name;
         this.town = town;
         this.age = age;
-
-        validate();
-    }
-
-    // I created this method to check that the parameters are correct
-    private void validate() throws Exception{
-        if(this.name == null){
-            throw new Exception("Name must not be null");
-        }
-
-        if(this.age == null){
-            this.age = 0;
-        }
     }
 
     public String getName() {
@@ -54,10 +41,20 @@ public class Person {
 
     @Override
     public String toString() {
-        return "Person{" +
-                "name='" + name + '\'' +
-                ", town='" + town + '\'' +
-                ", age=" + age +
+        String ageAux = "Unknow";
+        String townAux = "Unknow";
+
+        // If age is 0 or less than 0, it will be "Unknow"
+        if(this.age > 0)
+            ageAux = age.toString();
+
+        if(!this.town.isEmpty()){
+            townAux = town;
+        }
+
+        return "Name={" + name + '}' +
+                ", town={" + townAux + '}' +
+                ", age={" + ageAux +
                 '}';
     }
 }
