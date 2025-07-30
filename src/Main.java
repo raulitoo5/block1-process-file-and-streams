@@ -36,13 +36,10 @@ public class Main {
      */
 
     public static void main(String[] args) {
-        // This code is commented because I don’t have Java installed on my computer yet,
-        // so I still can’t execute the program from the terminal.
-
-//         if (args.length == 0) {
-//         System.err.println("Debes pasar la ruta del fichero como argumento.");
-//         System.exit(1);
-//         }
+         if (args.length == 0) {
+             System.err.println("Debes pasar la ruta del fichero como argumento.");
+             System.exit(1);
+         }
 
         AtomicInteger lineCounter = new AtomicInteger(0);
         AtomicInteger incorrectLines = new AtomicInteger(0);
