@@ -1,6 +1,5 @@
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Optional;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.stream.Stream;
 
@@ -71,12 +70,9 @@ public class Main {
         // Exercise 2.2.1. Filtrar personas menores de 25 años
         List<Person> personsLess25 = Utils.filterPersonsLess25(persons.stream());
 
-        System.out.println(personsLess25);
-
         // Exercise 2.2.2. Eliminar personas cuyo nombre empieza por “A”
         List<Person> personsWithoutA = Utils.filterNameStartA(persons.stream());
         Messages.personsWithoutA();
-        personsWithoutA.forEach(System.out::println);
 
         // Exercise 2.3.3
         // I created a method for these two exercises to avoid repeating code since the same functionality is required.
